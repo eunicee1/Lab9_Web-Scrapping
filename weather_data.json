@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2026-05-08 20:14:17",
+        "city": "Manila",
+        "forecast_date": "Day 1",
+        "temperature": "34 °C",
+        "temperature_min": "26 °F",
+        "temperature_max": "37 °F",
+        "condition": "Partly sunny.",
+        "wind": "4 km/h",
+        "humidity": "51%",
+        "pressure": "1007 mbar",
+        "visibility": "8 km",
+        "dew_point": "22 °C",
+        "feels_like": "39 °C"
+    },
+    {
+        "timestamp": "2026-05-08 20:14:17",
+        "city": "Manila",
+        "forecast_date": "Day 2",
+        "temperature": "34 °C",
+        "temperature_min": "26 °F",
+        "temperature_max": "37 °F",
+        "condition": "Partly sunny.",
+        "wind": "4 km/h",
+        "humidity": "51%",
+        "pressure": "1007 mbar",
+        "visibility": "8 km",
+        "dew_point": "22 °C",
+        "feels_like": "39 °C"
+    }
+]
